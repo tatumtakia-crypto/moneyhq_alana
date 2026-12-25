@@ -91,9 +91,6 @@
     })();
   </script>
   <style>
-    /* ============================================================
-       DESIGN TOKENS — Classic Traditional Pink & Champagne Gold
-       ============================================================ */
     :root {
       --bg-petal: #FFF4F7;
       --bg-outer: #FDE8EE;
@@ -150,7 +147,6 @@
       box-shadow: 0 0 45px rgba(169, 63, 104, 0.14);
     }
 
-    /* Sticky Header */
     .app-header {
       position: sticky;
       top: 0;
@@ -169,12 +165,7 @@
       gap: 10px;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      min-width: 0;
-    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
 
     .brand-icon {
       width: 38px;
@@ -215,6 +206,7 @@
       border: 1px solid rgba(255, 253, 253, 0.65);
       border-radius: 999px;
       padding: 8px 13px;
+      font-family: var(--font-sans);
       font-size: 11px;
       font-weight: 800;
       cursor: pointer;
@@ -269,6 +261,7 @@
       background: rgba(255, 255, 255, 0.16);
       border: 1px solid rgba(255, 246, 220, 0.36);
       color: #FFFDFD;
+      font-family: var(--font-sans);
       font-size: 11px;
       font-weight: 600;
       padding: 5px 11px;
@@ -285,7 +278,6 @@
       color: #FFFFFF;
     }
 
-    /* Main Content */
     .main-content { padding: 15px; }
 
     .tab-panel { display: none; animation: fadeIn 0.2s ease; }
@@ -296,7 +288,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Cards & Badges */
     .card {
       background: var(--surface-blush);
       border: 1px solid var(--rose-border);
@@ -333,10 +324,7 @@
 
     .badge-purple { background: var(--rose-soft); color: var(--pink-deep); border: 1px solid var(--rose-border); }
     .badge-diamond { background: var(--gold-tint); color: var(--gold-dark); border: 1px solid var(--gold-bright); }
-    .badge-emerald { background: var(--sage-bg); color: var(--sage); }
-    .badge-alert { background: var(--crimson-bg); color: var(--crimson); }
 
-    /* Hero Card */
     .hero-card {
       background: linear-gradient(145deg, #A93F68 0%, #C95B84 58%, #E89BB5 100%);
       color: #FFFDFD;
@@ -362,7 +350,6 @@
       margin: 4px 0 14px;
       color: #FFF6DC;
     }
-    .hero-surplus.positive { color: #FFF6DC; }
     .hero-surplus.negative { color: #FFE3E8; }
 
     .hero-grid {
@@ -376,7 +363,6 @@
     .hero-stat-label { font-size: 10px; color: #FFE8F0; text-transform: uppercase; font-weight: 600; }
     .hero-stat-val { font-size: 15px; font-weight: 800; color: #FFFDFD; margin-top: 2px; }
 
-    /* Split Rows */
     .split-row {
       display: flex;
       align-items: center;
@@ -395,7 +381,6 @@
     .split-amount strong { display: block; font-size: 16px; font-weight: 800; color: var(--pink-deep); }
     .split-amount span { font-size: 10px; color: var(--mauve-muted); font-weight: 600; }
 
-    /* Stacked Bar */
     .stacked-bar {
       width: 100%;
       height: 16px;
@@ -442,7 +427,6 @@
     .extra-card-amount { font-size: 24px; font-weight: 800; color: var(--pink-deep); margin: 4px 0 6px; }
     .extra-card p { font-size: 12px; color: var(--mauve-muted); }
 
-    /* Expenses (Sliders) */
     .sticky-surplus-bar {
       position: sticky;
       top: 132px;
@@ -536,7 +520,6 @@
       cursor: pointer;
     }
 
-    /* Goals */
     .goal-card {
       background: var(--surface-blush);
       border: 1px solid var(--rose-border);
@@ -581,6 +564,7 @@
       background: var(--rose-soft);
       border: 1px solid var(--rose-border);
       color: var(--plum-charcoal);
+      font-family: var(--font-sans);
       font-size: 11px;
       font-weight: 700;
       padding: 6px 10px;
@@ -589,7 +573,6 @@
     }
     .btn-chip.accent { background: var(--pink-deep); color: #FFF6DC; border-color: var(--gold-bright); }
 
-    /* AI Chat */
     .chat-container { display: flex; flex-direction: column; height: calc(100vh - 235px); min-height: 390px; }
 
     .chip-row { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
@@ -600,6 +583,7 @@
       background: var(--gold-tint);
       border: 1px solid var(--gold-accent);
       color: var(--plum-charcoal);
+      font-family: var(--font-sans);
       font-size: 11px;
       font-weight: 700;
       padding: 7px 12px;
@@ -676,6 +660,7 @@
       border: 1.5px solid var(--rose-border);
       border-radius: 14px;
       padding: 12px 14px;
+      font-family: var(--font-sans);
       font-size: 13px;
       color: var(--plum-charcoal);
       outline: none;
@@ -687,12 +672,12 @@
       border: 1px solid var(--gold-bright);
       border-radius: 14px;
       padding: 0 18px;
+      font-family: var(--font-sans);
       font-size: 13px;
       font-weight: 800;
       cursor: pointer;
     }
 
-    /* Bottom Nav */
     .bottom-nav {
       position: fixed;
       bottom: 0;
@@ -717,6 +702,7 @@
       flex-direction: column;
       align-items: center;
       gap: 3px;
+      font-family: var(--font-sans);
       font-size: 11px;
       font-weight: 700;
       color: var(--mauve-muted);
@@ -729,7 +715,6 @@
     .nav-btn.active { color: var(--pink-deep); background: var(--rose-soft); }
     .nav-btn.active .nav-icon { transform: scale(1.1); color: var(--gold-dark); }
 
-    /* Modals */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -780,6 +765,7 @@
       padding: 10px 12px;
       border: 1.5px solid var(--rose-border);
       border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
       font-size: 14px;
       color: var(--plum-charcoal);
       background: #FFFFFF;
@@ -802,7 +788,7 @@
     }
 
     .modal-actions { display: flex; gap: 8px; margin-top: 14px; }
-    .btn-modal { flex: 1; padding: 11px; border-radius: var(--radius-sm); font-size: 13px; font-weight: 800; border: none; cursor: pointer; }
+    .btn-modal { flex: 1; padding: 11px; border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: 13px; font-weight: 800; border: none; cursor: pointer; }
     .btn-cancel { background: var(--rose-soft); color: var(--plum-charcoal); }
     .btn-save { background: linear-gradient(135deg, var(--gold-bright), var(--rose-gold)); color: var(--plum-charcoal); }
     .btn-danger { background: var(--crimson-bg); color: var(--crimson); flex: 0.6; }
@@ -985,23 +971,24 @@
       <section id="tab-ai" class="tab-panel">
         <div class="chat-container">
           <div class="chip-row">
-            <button class="prompt-chip" type="button" data-prompt="Add rent 1200">Add rent $1,200</button>
-            <button class="prompt-chip" type="button" data-prompt="Add groceries 350">Add groceries $350</button>
-            <button class="prompt-chip" type="button" data-prompt="Summary">Budget summary</button>
+            <button class="prompt-chip" type="button" data-prompt="How can I optimize my budget?">Optimize budget</button>
+            <button class="prompt-chip" type="button" data-prompt="Add income Job 1600 biweekly">Add income $1,600</button>
+            <button class="prompt-chip" type="button" data-prompt="Add rent 1200 bills">Add rent $1,200</button>
+            <button class="prompt-chip" type="button" data-prompt="Add goal Emergency Fund 3000">Emergency goal</button>
           </div>
           <div class="chat-messages" id="chatMessages"></div>
           <form class="chat-form" id="chatForm">
-            <input class="chat-input" id="chatInput" type="text" placeholder="Ask or update budget (e.g. add electric 140)..." required />
-            <button class="chat-send" type="submit">Send</button>
+            <input class="chat-input" id="chatInput" type="text" placeholder="e.g. Add rent 1200 bills or How is my budget?" required />
+            <button class="chat-send" id="chatSendBtn" type="submit">Send</button>
           </form>
         </div>
       </section>
     </main>
 
-    <!-- Bottom Navigation Bar -->
+    <!-- Bottom Navigation -->
     <nav class="bottom-nav" aria-label="Primary Navigation">
       <button class="nav-btn active" data-tab="overview" type="button">
-        <span class="nav-icon">✿</span>
+        <span class="nav-icon">◈</span>
         <span>Overview</span>
       </button>
       <button class="nav-btn" data-tab="sliders" type="button">
@@ -1125,7 +1112,7 @@
   <div class="toast" id="toast"></div>
 
   <script>
-    const STORAGE_KEY = 'money_hq_pink_gold_complete_v1';
+    const STORAGE_KEY = 'money_hq_pink_gold_local_ai_v1';
     const FREQ_MULT = { weekly: 4.333, biweekly: 2.167, semimonthly: 2, monthly: 1 };
 
     function defaultState() {
@@ -1134,13 +1121,15 @@
         expenses: [],
         goals: [],
         baseSavingsPerCheck: 0,
-        chat: [{ role: 'ai', text: 'Welcome to Money HQ. Add income, adjust expenses, or ask me to log a bill or goal.' }],
+        chat: [{
+          role: 'ai',
+          text: 'Welcome to Money HQ. No API key needed—ask me to analyze your budget or type things like "Add income Job 1600 biweekly", "Add rent 1200 bills", or "Add goal Emergency Fund 3000".'
+        }],
         undoStack: []
       };
     }
 
     let state = loadState();
-    let activeTab = 'overview';
 
     function loadState() {
       try {
@@ -1169,48 +1158,32 @@
       t.textContent = msg;
       t.classList.add('show');
       clearTimeout(showToast._timer);
-      showToast._timer = setTimeout(() => t.classList.remove('show'), 2100);
+      showToast._timer = setTimeout(() => t.classList.remove('show'), 2200);
     }
 
     function fmtMoney(n) {
       return '$' + Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
     }
-
     function fmtMoney2(n) {
       return '$' + Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     }
 
-    /* Bottom Navigation & Tab Switching */
-    function switchTab(tabName) {
-      activeTab = tabName;
-      document.querySelectorAll('.tab-panel').forEach((panel) => {
-        panel.classList.toggle('active', panel.id === 'tab-' + tabName);
-      });
-      document.querySelectorAll('.nav-btn').forEach((btn) => {
-        btn.classList.toggle('active', btn.dataset.tab === tabName);
-      });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-
     document.querySelectorAll('.nav-btn').forEach((btn) => {
-      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      btn.addEventListener('click', () => {
+        const tab = btn.dataset.tab;
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.toggle('active', p.id === 'tab-' + tab));
+        document.querySelectorAll('.nav-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
     });
 
-    /* Modals */
     function openModal(id) { document.getElementById(id).classList.add('open'); }
     function closeModal(id) { document.getElementById(id).classList.remove('open'); }
-
-    document.querySelectorAll('[data-close]').forEach((btn) => {
-      btn.addEventListener('click', () => closeModal(btn.dataset.close));
+    document.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => closeModal(b.dataset.close)));
+    document.querySelectorAll('.modal-backdrop').forEach((bd) => {
+      bd.addEventListener('click', (e) => { if (e.target === bd) bd.classList.remove('open'); });
     });
 
-    document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
-      backdrop.addEventListener('click', (e) => {
-        if (e.target === backdrop) backdrop.classList.remove('open');
-      });
-    });
-
-    /* Income CRUD */
     document.getElementById('openAddIncomeBtn').addEventListener('click', () => {
       document.getElementById('incomeModalTitle').textContent = 'Add Income';
       document.getElementById('incomeId').value = '';
@@ -1252,7 +1225,6 @@
       showToast('Income saved');
     });
 
-    /* Expenses CRUD */
     document.getElementById('openAddExpenseBtn').addEventListener('click', () => {
       document.getElementById('expenseName').value = '';
       document.getElementById('expenseAmount').value = '';
@@ -1274,7 +1246,6 @@
       showToast('Expense added');
     });
 
-    /* Base Savings Slider */
     const baseSlider = document.getElementById('baseSavingsSlider');
     baseSlider.addEventListener('input', (e) => {
       state.baseSavingsPerCheck = Number(e.target.value) || 0;
@@ -1282,7 +1253,6 @@
       render();
     });
 
-    /* Goals CRUD */
     document.getElementById('openAddGoalBtn').addEventListener('click', () => {
       document.getElementById('goalName').value = '';
       document.getElementById('goalTarget').value = '';
@@ -1306,7 +1276,6 @@
       showToast('Goal added');
     });
 
-    /* AI Chat + Undo */
     function pushUndo(label) {
       state.undoStack.push({
         id: 'u_' + Date.now(),
@@ -1336,38 +1305,85 @@
       showToast('Action undone');
     };
 
-    function processChatPrompt(text) {
-      const clean = text.trim();
-      if (!clean) return;
+    function handleLocalAi(userText) {
+      const clean = userText.trim();
+      const lower = clean.toLowerCase();
       state.chat.push({ role: 'user', text: clean });
 
-      const lower = clean.toLowerCase();
       const numMatch = clean.match(/\$?\s*([\d,]+(?:\.\d+)?)/);
       const amount = numMatch ? Number(numMatch[1].replace(/,/g, '')) : null;
+      const t = computeTotals();
 
-      if (lower.startsWith('add ') && amount !== null) {
-        const name = clean.replace(/^add\s+/i, '').replace(/\$?\s*[\d,]+(?:\.\d+)?/, '').trim() || 'Expense';
-        const isFood = /grocer|food|meal/i.test(name);
-        pushUndo('Added expense ' + name);
-        state.expenses.push({
-          id: 'exp_' + Date.now(),
+      let reply = '';
+      let actionMeta = null;
+
+      if (/add\s+income/i.test(lower) && amount !== null) {
+        const freq = lower.includes('weekly') && !lower.includes('biweekly') ? 'weekly'
+          : lower.includes('semi') ? 'semimonthly'
+          : lower.includes('monthly') ? 'monthly' : 'biweekly';
+        const name = clean
+          .replace(/add\s+income/i, '')
+          .replace(/\$?\s*[\d,]+(?:\.\d+)?/, '')
+          .replace(/biweekly|semimonthly|semi-monthly|weekly|monthly/gi, '')
+          .trim() || 'Income';
+        pushUndo('Added income ' + name);
+        state.incomes.push({
+          id: 'inc_' + Date.now(),
           name,
           amount,
-          category: isFood ? 'food' : 'bills'
+          frequency: freq,
+          primary: state.incomes.length === 0
         });
-        state.chat.push({
-          role: 'ai',
-          text: `Added ${name} (${fmtMoney(amount)}/mo).`,
-          action: { undoId: state.undoStack[state.undoStack.length - 1].id, items: [`${name}: ${fmtMoney(amount)}/mo`] }
+        reply = `Added income "${name}" at ${fmtMoney(amount)} (${freq}).`;
+        actionMeta = { undoId: state.undoStack[state.undoStack.length - 1].id, items: [`Income: ${name} — ${fmtMoney(amount)}/${freq}`] };
+      } else if (/add\s+goal|create.*goal/i.test(lower) && amount !== null) {
+        const name = clean
+          .replace(/add\s+goal|create\s+(an?\s+)?goal/i, '')
+          .replace(/\$?\s*[\d,]+(?:\.\d+)?/, '')
+          .replace(/\b(of|for|target|saving)\b/gi, '')
+          .trim() || 'Savings Goal';
+        pushUndo('Added goal ' + name);
+        state.goals.push({
+          id: 'goal_' + Date.now(),
+          name,
+          target: amount,
+          saved: 0,
+          perCheck: Math.round(amount / 12)
         });
+        reply = `Created goal "${name}" with a target of ${fmtMoney(amount)}.`;
+        actionMeta = { undoId: state.undoStack[state.undoStack.length - 1].id, items: [`Goal: ${name} — target ${fmtMoney(amount)}`] };
+      } else if (/base\s*saving|auto.?save/i.test(lower) && amount !== null) {
+        pushUndo('Updated base savings');
+        state.baseSavingsPerCheck = amount;
+        reply = `Updated your auto-save to ${fmtMoney(amount)} per paycheck.`;
+        actionMeta = { undoId: state.undoStack[state.undoStack.length - 1].id, items: [`Base savings: ${fmtMoney(amount)}/check`] };
+      } else if (/^add\s+/i.test(lower) && amount !== null) {
+        const cat = /grocer|food|meal/i.test(lower) ? 'food' : /flex|fun|eat\s*out|dining|shop/i.test(lower) ? 'flex' : 'bills';
+        const name = clean
+          .replace(/^add\s+/i, '')
+          .replace(/\$?\s*[\d,]+(?:\.\d+)?/, '')
+          .replace(/\b(bills?|fixed|food|groceries|flex|cash|per\s*mo|\/mo|monthly|under)\b/gi, '')
+          .trim() || 'Expense';
+        pushUndo('Added expense ' + name);
+        state.expenses.push({ id: 'exp_' + Date.now(), name, amount, category: cat });
+        reply = `Added "${name}" (${fmtMoney(amount)}/mo) under ${cat === 'bills' ? 'Fixed Bills' : cat === 'food' ? 'Groceries' : 'Flex Cash'}.`;
+        actionMeta = { undoId: state.undoStack[state.undoStack.length - 1].id, items: [`Expense: ${name} — ${fmtMoney(amount)}/mo (${cat})`] };
+      } else if (/optim|advice|tip|help|how|summary|budget/i.test(lower)) {
+        if (t.monthlyIncome <= 0) {
+          reply = 'Start by adding an income source (tap "+ Add Income" at the top or type "Add income Job 1600 biweekly"). Once your income is in, I can calculate your surplus, savings rate, and paycheck split.';
+        } else if (t.surplus < 0) {
+          reply = `Your monthly deficit is ${fmtMoney(t.surplus)} (Income ${fmtMoney(t.monthlyIncome)} vs. Expenses ${fmtMoney(t.monthlyExpenses)} + Savings ${fmtMoney(t.savingsMo)}). Consider lowering your highest flex expense or temporarily reducing base savings per check.`;
+        } else {
+          const biggest = state.expenses.slice().sort((a, b) => b.amount - a.amount)[0];
+          reply = `Summary: ${fmtMoney(t.monthlyIncome)}/mo in, ${fmtMoney(t.monthlyExpenses)}/mo expenses, ${fmtMoney(t.savingsMo)}/mo saved (${t.savingsRate.toFixed(1)}% savings rate), leaving a +${fmtMoney(t.surplus)}/mo surplus.` +
+            (biggest ? ` Your largest expense is ${biggest.name} (${fmtMoney(biggest.amount)}/mo).` : '') +
+            ` You could put part of your surplus toward a savings goal.`;
+        }
       } else {
-        const totals = computeTotals();
-        state.chat.push({
-          role: 'ai',
-          text: `Monthly income: ${fmtMoney(totals.monthlyIncome)} · Expenses: ${fmtMoney(totals.monthlyExpenses)} · Surplus: ${fmtMoney(totals.surplus)}.`
-        });
+        reply = `Right now your monthly income is ${fmtMoney(t.monthlyIncome)}, expenses are ${fmtMoney(t.monthlyExpenses)}, and surplus is ${fmtMoney(t.surplus)}. Try: "Add income Job 1600 biweekly", "Add rent 1200 bills", "Add goal Emergency Fund 3000", or "Optimize budget".`;
       }
 
+      state.chat.push({ role: 'ai', text: reply, action: actionMeta });
       saveState();
       render();
     }
@@ -1375,56 +1391,35 @@
     document.getElementById('chatForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const input = document.getElementById('chatInput');
-      processChatPrompt(input.value);
+      const val = input.value.trim();
+      if (!val) return;
       input.value = '';
+      handleLocalAi(val);
     });
 
     document.querySelectorAll('.prompt-chip').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        processChatPrompt(chip.dataset.prompt);
-      });
+      chip.addEventListener('click', () => handleLocalAi(chip.dataset.prompt));
     });
 
-    /* Totals & Render */
     function computeTotals() {
-      const monthlyIncome = state.incomes.reduce((sum, inc) => sum + inc.amount * (FREQ_MULT[inc.frequency] || 1), 0);
+      const monthlyIncome = state.incomes.reduce((s, i) => s + i.amount * (FREQ_MULT[i.frequency] || 1), 0);
       const billsMo = state.expenses.filter((e) => e.category === 'bills').reduce((s, e) => s + e.amount, 0);
       const foodMo = state.expenses.filter((e) => e.category === 'food').reduce((s, e) => s + e.amount, 0);
       const flexMo = state.expenses.filter((e) => e.category === 'flex').reduce((s, e) => s + e.amount, 0);
       const monthlyExpenses = billsMo + foodMo + flexMo;
-
       const primary = state.incomes.find((i) => i.primary) || state.incomes[0] || null;
       const checksPerMo = primary ? (FREQ_MULT[primary.frequency] || 2.167) : 2.167;
       const goalMo = state.goals.reduce((s, g) => s + g.perCheck * checksPerMo, 0);
       const baseSaveMo = state.baseSavingsPerCheck * checksPerMo;
       const savingsMo = baseSaveMo + goalMo;
-
       const surplus = monthlyIncome - monthlyExpenses - savingsMo;
       const savingsRate = monthlyIncome > 0 ? (savingsMo / monthlyIncome) * 100 : 0;
-
-      const biweeklyPrimary = primary && primary.frequency === 'biweekly' ? primary.amount : 0;
-      const bonusAnnual = biweeklyPrimary * 2;
-
-      return {
-        primary,
-        checksPerMo,
-        monthlyIncome,
-        billsMo,
-        foodMo,
-        flexMo,
-        monthlyExpenses,
-        baseSaveMo,
-        goalMo,
-        savingsMo,
-        surplus,
-        savingsRate,
-        bonusAnnual
-      };
+      const bonusAnnual = primary && primary.frequency === 'biweekly' ? primary.amount * 2 : 0;
+      return { primary, checksPerMo, monthlyIncome, billsMo, foodMo, flexMo, monthlyExpenses, baseSaveMo, goalMo, savingsMo, surplus, savingsRate, bonusAnnual };
     }
 
     function render() {
       const t = computeTotals();
-
       document.getElementById('headerMonthlyIncome').textContent = fmtMoney(t.monthlyIncome);
       document.getElementById('headerScheduleBadge').textContent = t.primary ? t.primary.frequency : 'Blank Slate';
 
@@ -1449,7 +1444,7 @@
       });
 
       const surplusEl = document.getElementById('heroSurplus');
-      surplusEl.textContent = (t.surplus >= 0 ? '+' : '') + fmtMoney(t.surplus);
+      surplusEl.textContent = (t.surplus > 0 ? '+' : '') + fmtMoney(t.surplus);
       surplusEl.className = 'hero-surplus ' + (t.surplus >= 0 ? 'positive' : 'negative');
       document.getElementById('heroIncome').textContent = fmtMoney(t.monthlyIncome);
       document.getElementById('heroExpenses').textContent = fmtMoney(t.monthlyExpenses);
@@ -1471,7 +1466,6 @@
       document.getElementById('barSave').style.width = ((t.savingsMo / totalAlloc) * 100) + '%';
       document.getElementById('barFlex').style.width = ((t.flexMo / totalAlloc) * 100) + '%';
       document.getElementById('breakdownTotalBadge').textContent = fmtMoney(t.monthlyExpenses) + '/mo';
-
       document.getElementById('categorySummaryList').innerHTML = state.expenses.length
         ? state.expenses.map((e) => `<div class="category-row"><span>${e.name}</span><strong>${fmtMoney(e.amount)}/mo</strong></div>`).join('')
         : '<div class="category-row"><span>No expenses added yet</span><strong>$0/mo</strong></div>';
@@ -1484,7 +1478,7 @@
       baseSlider.value = state.baseSavingsPerCheck;
       document.getElementById('baseSavingsVal').textContent = fmtMoney(state.baseSavingsPerCheck);
       document.getElementById('baseSavingsBadge').textContent = fmtMoney(state.baseSavingsPerCheck) + '/check';
-      document.getElementById('sliderSurplusPill').textContent = (t.surplus >= 0 ? '+' : '') + fmtMoney(t.surplus);
+      document.getElementById('sliderSurplusPill').textContent = (t.surplus > 0 ? '+' : '') + fmtMoney(t.surplus);
 
       const slidersList = document.getElementById('slidersList');
       slidersList.innerHTML = '';
@@ -1500,7 +1494,7 @@
               <span class="slider-name">${exp.name}</span>
               <span style="display:flex;align-items:center;gap:6px;">
                 <span class="slider-value-badge">${fmtMoney(exp.amount)}</span>
-                <button class="btn-icon-del" type="button" aria-label="Delete ${exp.name}">✕</button>
+                <button class="btn-icon-del" type="button">✕</button>
               </span>
             </div>
             <input type="range" class="diamond-slider" min="0" max="${maxVal}" step="5" value="${exp.amount}" />
